@@ -5,4 +5,4 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY app.py .
 COPY catalog ./catalog
 EXPOSE 8089
-CMD ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8089"]
+CMD ["uvicorn", "app:app", "--host", "127.0.0.1", "--port", "8089"]
