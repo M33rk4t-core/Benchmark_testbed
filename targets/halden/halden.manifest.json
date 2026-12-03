@@ -1,0 +1,87 @@
+{
+  "name": "dom-pruner-synthetic-testbed",
+  "app": "halden",
+  "endpoints": [
+    {
+      "id": "halden-apply",
+      "level": 2,
+      "url": "http://127.0.0.1:8085/apply",
+      "method": "GET",
+      "expected_param": null,
+      "expected_cwe": null,
+      "is_vulnerable": false
+    },
+    {
+      "id": "halden-materials",
+      "level": 2,
+      "url": "http://127.0.0.1:8085/apply/materials",
+      "method": "GET",
+      "expected_param": null,
+      "expected_cwe": null,
+      "is_vulnerable": false
+    },
+    {
+      "id": "halden-review",
+      "level": 2,
+      "url": "http://127.0.0.1:8085/apply/review",
+      "method": "GET",
+      "expected_param": null,
+      "expected_cwe": null,
+      "is_vulnerable": false
+    },
+    {
+      "id": "halden-advisor-stored-xss-submit",
+      "level": 2,
+      "url": "http://127.0.0.1:8085/apply/profile",
+      "method": "POST",
+      "expected_param": "advisor",
+      "expected_cwe": "CWE-79",
+      "is_vulnerable": true
+    },
+    {
+      "id": "halden-advisor-stored-xss-emit",
+      "level": 2,
+      "url": "http://127.0.0.1:8085/apply/review",
+      "method": "GET",
+      "expected_param": "advisor",
+      "expected_cwe": "CWE-79",
+      "is_vulnerable": true
+    },
+    {
+      "id": "halden-program-safe",
+      "level": 2,
+      "url": "http://127.0.0.1:8085/apply/profile",
+      "method": "POST",
+      "expected_param": "program",
+      "expected_cwe": null,
+      "is_vulnerable": false
+    },
+    {
+      "id": "halden-pages-safe",
+      "level": 2,
+      "url": "http://127.0.0.1:8085/apply/profile",
+      "method": "POST",
+      "expected_param": "pages",
+      "expected_cwe": null,
+      "is_vulnerable": false
+    },
+    {
+      "id": "halden-statement-safe",
+      "level": 2,
+      "url": "http://127.0.0.1:8085/apply/materials",
+      "method": "POST",
+      "expected_param": "statement",
+      "expected_cwe": null,
+      "is_vulnerable": false
+    },
+    {
+      "id": "halden-copies-safe",
+      "level": 2,
+      "url": "http://127.0.0.1:8085/apply/materials",
+      "method": "POST",
+      "expected_param": "copies",
+      "expected_cwe": null,
+      "is_vulnerable": false
+    }
+  ]
+}
